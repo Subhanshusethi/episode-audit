@@ -9,6 +9,7 @@ description = "Find the bad episodes in a LeRobot dataset before you train on th
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10"
+authors = [{ name = "Subhanshu Sethi" }]
 keywords = ["lerobot", "robotics", "imitation-learning", "dataset", "data-quality", "teleoperation"]
 classifiers = [
     "Programming Language :: Python :: 3",
@@ -22,6 +23,11 @@ video = ["opencv-python-headless>=4.8", "pillow>=10"]
 hub = ["huggingface_hub>=0.20"]
 all = ["episode-audit[video,hub]"]
 dev = ["episode-audit[video]", "pytest>=8", "ruff>=0.6"]
+
+[project.urls]
+Homepage = "https://github.com/Subhanshusethi/episode-audit"
+Repository = "https://github.com/Subhanshusethi/episode-audit"
+Issues = "https://github.com/Subhanshusethi/episode-audit/issues"
 
 [project.scripts]
 episode-audit = "episode_audit.cli:main"

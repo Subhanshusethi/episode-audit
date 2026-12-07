@@ -13,7 +13,7 @@ joint data and the videos, and gives you:
 It doesn't import `lerobot`: numpy and pyarrow are enough for the joint checks, and OpenCV + ffmpeg add the
 video checks.
 
-![report screenshot](docs/report.png)
+![report screenshot](https://raw.githubusercontent.com/Subhanshusethi/episode-audit/main/docs/report.png)
 
 ## Why
 
@@ -35,7 +35,7 @@ review had found, in seconds.
 ## Install
 
 ```bash
-pip install "episode-audit[video] @ git+https://github.com/Subhanshusethi/episode-audit"
+pip install "episode-audit[video]"
 # needs ffmpeg/ffprobe on PATH for the video checks
 ```
 
@@ -112,7 +112,7 @@ everything into a single delete/review list with a ready-to-run cleanup command.
 The per-episode metrics (`compute_episode_metrics`, `detect_outliers` in `metrics.py`) are ported unchanged
 from `lerobot-dataset-quality` by Stefano Maestri, proposed to LeRobot in
 [huggingface/lerobot#3762](https://github.com/huggingface/lerobot/pull/3762) (Apache-2.0), so the numbers
-match that tool. See [NOTICE](NOTICE).
+match that tool. See [NOTICE](https://github.com/Subhanshusethi/episode-audit/blob/main/NOTICE).
 
 ## Development
 
