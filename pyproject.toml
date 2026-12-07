@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "episode-audit"
+dynamic = ["version"]
+description = "Find the bad episodes in a LeRobot dataset before you train on them."
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+keywords = ["lerobot", "robotics", "imitation-learning", "dataset", "data-quality", "teleoperation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = ["numpy>=1.24", "pyarrow>=12"]
+
+[project.optional-dependencies]
+video = ["opencv-python-headless>=4.8", "pillow>=10"]
+hub = ["huggingface_hub>=0.20"]
+all = ["episode-audit[video,hub]"]
+dev = ["episode-audit[video]", "pytest>=8", "ruff>=0.6"]
+
+[project.scripts]
+episode-audit = "episode_audit.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "episode_audit.__version__" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

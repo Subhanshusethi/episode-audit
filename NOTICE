@@ -1,0 +1,7 @@
+episode-audit
+Copyright 2026 Subhanshu Sethi
+
+This product includes code ported from lerobot-dataset-quality by Stefano Maestri,
+proposed to huggingface/lerobot in PR #3762 (https://github.com/huggingface/lerobot/pull/3762),
+licensed under the Apache License, Version 2.0. The ported functions are
+compute_episode_metrics and detect_outliers in src/episode_audit/metrics.py.
